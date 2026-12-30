@@ -10,6 +10,24 @@ import quran_english_audio as audio
 
 
 class EnglishAudioTests(unittest.TestCase):
+    def test_encoder_transport_padding_is_explicit_and_bounded(self):
+        for count, expected in ((57600,0),(57601,46),(57641,6),(57646,1),
+                                (57647,0),(57648,0),(17906153,6)):
+            self.assertEqual(audio.encoder_transport_padding(count), expected)
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d)
+            raw = p / "source.pcm"
+            # Exact failing MPEG-2 frame remainder from Surah 21.
+            samples = 57641
+            raw.write_bytes((b"\x80\x00\x80\xff" * (samples // 2)) + b"\x80\x00")
+            encoded = p / "encoded.mp3"
+            decoded = p / "decoded.pcm"
+            pad = audio.encode_verified_pcm(raw, encoded, decoded, samples)
+            self.assertEqual(pad, 6)
+            self.assertEqual(decoded.stat().st_size, (samples + pad) * 2)
+            self.assertEqual(raw.stat().st_size, (samples + pad) * 2)
+            self.assertEqual(raw.read_bytes()[-pad * 2:], b"\0" * (pad * 2))
+
     def test_pinned_inventory_complete(self):
         spec = audio.load_index()
         self.assertEqual(len(spec["entries"]), 6349)
