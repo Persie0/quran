@@ -1,0 +1,43 @@
+name: Publish licensed Quran Bengali translation
+on:
+  push:
+    branches: [main]
+    paths:
+      - editions/ben-quranenc-rowwad-1-1-4.json
+      - tools/quran_bengali.py
+      - tools/quran_enc_packaging.py
+      - tools/test_quran_bengali.py
+      - .github/workflows/publish-quran-bengali-translation.yml
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish verified draft (unchecked = validation only)
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: quran-ben-quranenc-rowwad-1-1-4-text-v1
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate repository and test
+        run: |
+          test "$GITHUB_REPOSITORY" = Persie0/quran
+          test "$GITHUB_REF" = refs/heads/main
+          command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          python3 -m unittest discover -s tools -v
+      - name: Prepare and verify immutable Bengali translation
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISH: ${{ github.event_name == 'push' || inputs.publish }}
+        run: |
+          args=(--work "$RUNNER_TEMP/quran-bengali")
+          if [ "$PUBLISH" = true ]; then args+=(--publish); fi
+          python3 tools/quran_bengali.py "${args[@]}"
