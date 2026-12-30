@@ -1,0 +1,42 @@
+# Quran reader language and licensing plan
+
+## Provisional language priority
+
+Plan to start with Arabic and add these translations and localized interfaces in this provisional order:
+
+1. Arabic (canonical Arabic original, Tanzil Uthmani Medina Mushaf, narration of Hafs; never a dialect rewrite)
+2. Indonesian
+3. Urdu
+4. Bengali
+5. Turkish
+6. Persian
+7. English
+8. Hausa
+9. Punjabi (Shahmukhi locale)
+10. Hindi
+11. Pashto
+12. Malay
+13. French
+14. Uzbek
+15. Somali
+16. Kurdish (separate script/language locales; do not merge dialect texts)
+17. Russian
+18. Swahili
+19. Javanese
+20. Mandarin
+
+This is an approximate audience/reach priority, informed by [Pew Research Center's 2025 Muslim population estimates](https://www.pewresearch.org/religion/2025/06/09/muslim-population-change/), not an exact ranking of Muslims' native languages. Country-based demographic estimates cannot establish mother-tongue counts. Canonical Quran Arabic is a distinct original-text edition; translations, commentary, interface languages and spoken translation narration must be identified separately and never portrayed as alternate Arabic Quran texts.
+
+## Verified Arabic original
+
+Tanzil's [official download](https://tanzil.net/download/) and [text license](https://tanzil.net/docs/Text_License) permit attributed verbatim redistribution under the source terms; do not modify the text. The downloaded notice specifies Creative Commons Attribution 3.0 and requires preserving the notice and linking to Tanzil. The source [Uthmani](https://tanzil.net/docs/uthmani) and [Medina Mushaf](https://tanzil.net/docs/medina_mushaf) pages identify the script and Hafs reading. No Arabic speech synthesis or recitation is presented as an authentic recording.
+
+## English translation candidate
+
+[ClearQuran](https://clearquran.com/download/) explicitly permits commercial use of its Quran English translation and supplied audio under CC BY-ND 4.0 with additional format/cutting/rearrangement permissions, while retaining the exact words and attribution. An independent check inspected the publisher's Allah Edition translation ZIP (265,199 bytes, SHA-256 `3ca939fee6186ce06db165df29dfa2b8e66179c198f41c4924bc2e15be725876`, source [download](https://d.clearquran.com/text/clearquran-txt-allah-edition.zip)). The included README attributes Talal Itani and dates the text October 9, 2026; all 6,236 numbered verse IDs were present. This is a separate **English translation**, not the original Arabic text. The publisher's English narration is only translation audio, not Arabic recitation. No English edition or narration is included in this initial Arabic release. A separate exact-source, edition- and rights-verified release is needed.
+
+## Other translations and audio
+
+QuranEnc's Indonesian and Urdu redistribution policy is conditional; commercial use is not explicit in the vetted policy, so confirm rights before including in a monetized app. No translation should be copied or republished from an online reader without edition-specific redistribution permission.
+
+Arabic recording rights must be verified for the exact reciter, recording, and files, separate from the Arabic text license. Quran.com cannot provide a redistribution license for third-party recordings merely by hosting or linking them. No complete independently vetted licensed Arabic recitation archive is established in this round; an incomplete collection described as CC0 still needs qualified authenticity/coverage and rights review. Do not manufacture ayah timestamps, use text-to-speech as a substitute for authentic Arabic recitation, or conflate English translation narration with Quran recitation. Only release audio and timing once the exact licensed source, chapter/ayah identity and measured alignment have been checked.
