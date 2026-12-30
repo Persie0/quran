@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - editions/clearquran-english-audio-index.json
+      - tools/quran_english_audio.py
       - .github/workflows/publish-quran-english-audio.yml
   workflow_dispatch:
     inputs:

@@ -93,12 +93,17 @@ def decode_file(mp3_path, out):
                             check=True, timeout=600)
 
 
-def compare_pcm(original, decoded):
+def compare_pcm(original, decoded, source_samples=None):
     """Exact sample length, and a coarse aligned-waveform integrity check (not speech recognition)."""
     require(original.stat().st_size == decoded.stat().st_size, "gapless decoded length mismatch")
     xx = yy = xy = 0
+    remaining = original.stat().st_size if source_samples is None else source_samples * 2
+    require(0 < remaining <= original.stat().st_size, "invalid source prefix")
     with original.open("rb") as a, decoded.open("rb") as b:
-        while x := a.read(131072):
+        while remaining:
+            x = a.read(min(131072, remaining))
+            require(len(x) > 0, "source PCM truncated")
+            remaining -= len(x)
             y = b.read(len(x))
             require(len(y) == len(x), "decoded PCM truncated")
             ax, ay = array("h", x), array("h", y)
@@ -119,6 +124,46 @@ def ms(samples):
 
 def ref(record):
     return {"url": URL + record["name"], "sha256": record["sha256"], "bytes": record["bytes"]}
+
+
+def encoder_transport_padding(samples):
+    """Make MPEG-2 final frame gapless representable without moving any source boundary.
+
+    With the 576-sample frame and libmp3lame/decoder combined initial skip
+    of 1105, the final packet cannot discard more than 576 samples. For
+    positive remaining lengths 1..46 the shortest exactly decoded
+    transport remainder is 2*576-1105 = 47. Explicitly append only that
+    missing zero tail. All other lengths need no transport padding.
+    """
+    require(type(samples) is int and samples > 0, "invalid source PCM sample count")
+    remainder = samples % 576
+    return 47 - remainder if 0 < remainder < 47 else 0
+
+
+def encode_verified_pcm(pcm, encoded, decoded, samples):
+    require(pcm.stat().st_size == samples * 2, "source PCM size mismatch")
+    padding = encoder_transport_padding(samples)
+    if padding:
+        with pcm.open("ab") as f:
+            f.write(b"\0" * (padding * 2))
+    subprocess.run(FFMPEG + ["-f", "s16le", "-ar", str(RATE), "-ac", "1", "-i", str(pcm),
+                            "-map_metadata", "-1", "-codec:a", "libmp3lame", "-b:a", BITRATE,
+                            "-write_xing", "1", "-id3v2_version", "0",
+                            "-write_id3v1", "0", str(encoded)],
+                   check=True, timeout=600)
+    probe = json.loads(subprocess.run(
+        ["ffprobe", "-v", "error", "-show_entries",
+         "stream=codec_name,codec_type,sample_rate,channels,bit_rate", "-of", "json", str(encoded)],
+        capture_output=True, check=True, timeout=60).stdout)
+    streams = probe.get("streams", [])
+    require(len(streams) == 1 and streams[0] == {
+        "codec_name": "mp3", "codec_type": "audio", "sample_rate": str(RATE),
+        "channels": 1, "bit_rate": "24000"}, "unexpected encoded audio profile")
+    decode_file(encoded, decoded)
+    require(decoded.stat().st_size == (samples + padding) * 2,
+            f"gapless decoded length mismatch: source={samples}, transportPadding={padding}, "
+            f"expected={samples + padding}, decoded={decoded.stat().st_size // 2}")
+    return padding
 
 
 def build_chapter(surah, names, read, expected, output):
@@ -148,32 +193,20 @@ def build_chapter(surah, names, read, expected, output):
                                  "sourceName": n, "sourceSha256": sha(data),
                                  "sourceBytes": len(data), "sourceCrc32": expected[n]["crc32"]})
                 count += size
-        subprocess.run(FFMPEG + ["-f", "s16le", "-ar", str(RATE), "-ac", "1", "-i", str(pcm),
-                                "-map_metadata", "-1", "-codec:a", "libmp3lame", "-b:a", BITRATE,
-                                "-write_xing", "1", "-id3v2_version", "0",
-                                "-write_id3v1", "0", str(encoded)],
-                       check=True, timeout=600)
-        probe = json.loads(subprocess.run(
-            ["ffprobe", "-v", "error", "-show_entries",
-             "stream=codec_name,codec_type,sample_rate,channels,bit_rate", "-of", "json", str(encoded)],
-            capture_output=True, check=True, timeout=60).stdout)
-        streams = probe.get("streams", [])
-        require(len(streams) == 1 and streams[0] == {
-            "codec_name": "mp3", "codec_type": "audio", "sample_rate": str(RATE),
-            "channels": 1, "bit_rate": "24000"}, "unexpected encoded audio profile")
-        decode_file(encoded, decoded)
-        corr = compare_pcm(pcm, decoded)
+        padding = encode_verified_pcm(pcm, encoded, decoded, count)
+        corr = compare_pcm(pcm, decoded, count)
         record = put(output, stem + ".mp3", encoded.read_bytes())
     timing = {"schemaVersion": 1, "edition": EDITION, "language": "en", "surah": surah,
               "kind": "measured-source-segments", "sampleRate": RATE,
-              "decodedSamples": count, "durationMs": ms(count),
+              "sourceSamples": count, "terminalEncoderPaddingSamples": padding,
+              "decodedSamples": count + padding, "durationMs": ms(count + padding),
               "audioSha256": record["sha256"], "audioBytes": record["bytes"],
               "qualityCheck": {"alignedPcmCorrelation": corr},
               "leadIn": segments[0] if lead_in else None,
               "ayahs": segments[1:] if lead_in else segments}
     timing_rec = put(output, stem + "_segments.json", json_bytes(timing))
     return {"surah": surah, "ayahCount": len(timing["ayahs"]),
-            "audio": {**ref(record), "durationMs": ms(count)}, "timing": ref(timing_rec)}
+            "audio": {**ref(record), "durationMs": ms(count + padding)}, "timing": ref(timing_rec)}
 
 
 def file_sha(path):
@@ -195,7 +228,10 @@ def build(path, output):
         notice = checked_member(a.read, expected, "_readme.txt")
         require(sha(notice) == NOTICE_SHA, "publisher narration notice changed")
         for surah in range(1, 115):
-            entry = build_chapter(surah, chapter_names(surah), a.read, expected, output)
+            try:
+                entry = build_chapter(surah, chapter_names(surah), a.read, expected, output)
+            except Exception as error:
+                raise RuntimeError(f"surah {surah:03} failed validation: {error}") from error
             require(entry["ayahCount"] == COUNTS[surah - 1], "incomplete chapter")
             surahs.append(entry)
             print("Verified", surah, entry["audio"]["durationMs"], flush=True)
@@ -210,7 +246,7 @@ def build(path, output):
                  "sourceNotice": notice.decode("utf-8"),
                  "encoding": {"codec": "MP3", "sampleRate": RATE, "channels": 1, "bitrateKbps": 24},
                  "timingKind": "measured-source-segments",
-                 "timingExplanation": "Measured decoded segment boundaries, not word alignment; publisher identity, not independent spoken-text transcription."}
+                 "timingExplanation": "Measured decoded source segment boundaries; explicitly measured terminal encoder transport zero padding outside verses if needed; not word alignment or independent spoken-text transcription."}
     manifest = {"schemaVersion": 1, "edition": EDITION, "language": "en",
                 "kind": "translation-narration", "narration": narration, "surahs": surahs}
     records = []
