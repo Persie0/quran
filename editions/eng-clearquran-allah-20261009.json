@@ -1,0 +1,31 @@
+{
+  "id": "eng-clearquran-allah-20261009",
+  "language": "en",
+  "name": "Clear Quran — Allah Edition (English translation)",
+  "kind": "translation-of-meanings",
+  "license": "CC-BY-ND-4.0",
+  "sourceUrl": "https://d.clearquran.com/text/clearquran-txt-allah-edition.zip",
+  "licenseUrl": "https://clearquran.com/download/",
+  "licenseDeed": "https://creativecommons.org/licenses/by-nd/4.0/",
+  "sourceLink": "https://clearquran.com/",
+  "sourceSha256": "3ca939fee6186ce06db165df29dfa2b8e66179c198f41c4924bc2e15be725876",
+  "sourceBytes": 265199,
+  "sourceMember": "clearquran-allah-edition.txt",
+  "sourceMemberBytes": 803244,
+  "sourceMemberSha256": "138b00041d6013f2dd96e84038529044da53748e8c534942af37edd2a4ca3eb5",
+  "noticeMember": "_readme.txt",
+  "noticeBytes": 358,
+  "noticeSha256": "03d5717e0d67cef794f426b3e36f5fa1d2d2ec1dfbc956222b4d892c2e8a2c2e",
+  "updated": "2026-10-09",
+  "translator": "Talal Itani",
+  "attribution": "Translation by Talal Itani, ClearQuran.com",
+  "metadata": {
+    "sourceUrl": "https://tanzil.net/res/text/metadata/quran-data.xml",
+    "sourceSha256": "8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a",
+    "sourceBytes": 77234,
+    "copyright": "(C) 2008-2009 Tanzil.info",
+    "license": "cc-by",
+    "licenseVersion": null,
+    "sourceLink": "https://tanzil.net/docs/Quran_Metadata"
+  }
+}
