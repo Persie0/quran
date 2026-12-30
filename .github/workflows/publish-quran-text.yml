@@ -1,0 +1,39 @@
+name: Publish licensed Quran Arabic text
+on:
+  push:
+    branches: [main]
+    paths:
+      - editions/ara-tanzil-uthmani-v1.json
+      - .github/workflows/publish-quran-text.yml
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish verified draft (unchecked = validation only)
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: quran-ara-tanzil-uthmani-v1-text-v1
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate repository and test
+        run: |
+          test "$GITHUB_REPOSITORY" = Persie0/quran
+          test "$GITHUB_REF" = refs/heads/main
+          python3 -m unittest discover -s tools -v
+      - name: Prepare and verify immutable original Quran text
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISH: ${{ github.event_name == 'push' || inputs.publish }}
+        run: |
+          args=(--work "$RUNNER_TEMP/quran-arabic")
+          if [ "$PUBLISH" = true ]; then args+=(--publish); fi
+          python3 tools/quran_text.py "${args[@]}"
