@@ -1,0 +1,3336 @@
+{
+  "schemaVersion": 1,
+  "status": "research-metadata-only-not-approved-for-playback",
+  "asOf": "2026-12-30",
+  "reciter": "Aaqib Azeez",
+  "commonsUser": "Atcovi",
+  "declaredReading": "Hafs an Asim / murattal",
+  "sourceCategory": "https://commons.wikimedia.org/wiki/Category:Recitations_of_the_Qur%27an_by_Aaqib_Azeez",
+  "reciterStatementRevision": "https://commons.wikimedia.org/w/index.php?title=User_talk:Atcovi&oldid=1327426138",
+  "license": "CC0-1.0",
+  "selectionRule": "Newest current original upload timestamp, provisional metadata selection; reciter may prefer a different take, verify before use.",
+  "audioDownloaded": false,
+  "audioReviewed": false,
+  "verifiedSpokenAyat": 0,
+  "timingsVerified": false,
+  "expectedCanonicalAyat": 6236,
+  "surahs": [
+    {
+      "surah": 1,
+      "expectedCanonicalAyat": 7,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 1, Al-Fatiha (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 1, Al-Fatiha (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 198886594,
+          "descriptionRevisionId": 1317651628,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_1,_Al-Fatiha_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317651628",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Chapter_1%2C_Al-Fatiha_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-05T01:13:45Z",
+          "metadataReportedSha1": "2d138093e4f86215368e1c1eb0356c4fbbe7d093",
+          "metadataReportedBytes": 2351078,
+          "metadataReportedDurationSeconds": 58.7755,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 2,
+      "expectedCanonicalAyat": 286,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 2, Al-Baqarah (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 2, Al-Baqarah (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 198823114,
+          "descriptionRevisionId": 1326160166,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_2,_Al-Baqarah_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1326160166",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Chapter_2%2C_Al-Baqarah_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-04T02:19:02Z",
+          "metadataReportedSha1": "b19e8a79fc3cc1209266eab1fb82eae618985fbc",
+          "metadataReportedBytes": 348401429,
+          "metadataReportedDurationSeconds": 8710.034275,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 3,
+      "expectedCanonicalAyat": 200,
+      "status": "quarantined",
+      "reason": "Reciter acknowledges minor tajweed mistakes; replacement planned.",
+      "provisionalSelection": "File:Chapter 3, Al Imran (Murattal) - Recitation of the Holy Qur'an.wav",
+      "files": [
+        {
+          "title": "File:Chapter 3, Al Imran (Murattal) - Recitation of the Holy Qur'an.wav",
+          "pageId": 193636070,
+          "descriptionRevisionId": 1308950801,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_3,_Al_Imran_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.wav",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1308950801",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Chapter_3%2C_Al_Imran_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.wav",
+          "latestUploadTimestamp": "2026-06-10T23:16:30Z",
+          "metadataReportedSha1": "6d16eeb75e15edeb23fc08f2789f1720851019c0",
+          "metadataReportedBytes": 1791154100,
+          "metadataReportedDurationSeconds": 5076.966848072562,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 4,
+      "expectedCanonicalAyat": 176,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 4, An-Nisa (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 4, An-Nisa (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+          "pageId": 193820537,
+          "descriptionRevisionId": 1324453519,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_4,_An-Nisa_(Murattal)_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1324453519",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Chapter_4%2C_An-Nisa_%28Murattal%29_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-06-13T23:32:58Z",
+          "metadataReportedSha1": "6c5b7ad80a5d29fe0e5b2e4651e8be54373d76d7",
+          "metadataReportedBytes": 222029361,
+          "metadataReportedDurationSeconds": 5550.706925,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 5,
+      "expectedCanonicalAyat": 120,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 5, Al-Ma'idah (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 5, Al-Ma'idah (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+          "pageId": 193741581,
+          "descriptionRevisionId": 1317656289,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_5,_Al-Ma%27idah_(Murattal)_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317656289",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Chapter_5%2C_Al-Ma%27idah_%28Murattal%29_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-06-12T18:40:23Z",
+          "metadataReportedSha1": "b4433a63f504c55d5818187baa24e9bbc2c04c75",
+          "metadataReportedBytes": 170035239,
+          "metadataReportedDurationSeconds": 4250.853875,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 6,
+      "expectedCanonicalAyat": 165,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 6, Al-An'am (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 6, Al-An'am (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+          "pageId": 194206366,
+          "descriptionRevisionId": 1317658602,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_6,_Al-An%27am_(Murattal)_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317658602",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Chapter_6%2C_Al-An%27am_%28Murattal%29_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-06-20T16:27:02Z",
+          "metadataReportedSha1": "474cf90829ad08d45f5b6e810e7f675a410f9e54",
+          "metadataReportedBytes": 180099696,
+          "metadataReportedDurationSeconds": 4502.4653,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 7,
+      "expectedCanonicalAyat": 206,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 7, Al-A'raf (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 7, Al-A'raf (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+          "pageId": 198291522,
+          "descriptionRevisionId": 1324454209,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_7,_Al-A%27raf_(Murattal)_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1324454209",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Chapter_7%2C_Al-A%27raf_%28Murattal%29_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-08-27T17:13:03Z",
+          "metadataReportedSha1": "b5a6e1cbde692804d205ba17e9c2f5455ee8ce63",
+          "metadataReportedBytes": 192606174,
+          "metadataReportedDurationSeconds": 4815.1249,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 8,
+      "expectedCanonicalAyat": 75,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 8, Al-Anfal (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 8, Al-Anfal (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 179153190,
+          "descriptionRevisionId": 1168018065,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_8,_Al-Anfal_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1168018065",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Chapter_8%2C_Al-Anfal_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-11-29T21:16:20Z",
+          "metadataReportedSha1": "98f6b2b56b900c34e3c9dede2c2ad9960df81b8b",
+          "metadataReportedBytes": 27524203,
+          "metadataReportedDurationSeconds": 2060.173135581808,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 9,
+      "expectedCanonicalAyat": 129,
+      "status": "quarantined",
+      "reason": "Reciter specifies replacement planned; not an approved final version.",
+      "provisionalSelection": "File:Chapter 9, At-Tawbah (Murattal) - Recitation of the Holy Qur'an.wav",
+      "files": [
+        {
+          "title": "File:Chapter 9, At-Tawbah (Murattal) - Recitation of the Holy Qur'an.wav",
+          "pageId": 172617623,
+          "descriptionRevisionId": 1272140967,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_9,_At-Tawbah_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.wav",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1272140967",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Chapter_9%2C_At-Tawbah_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.wav",
+          "latestUploadTimestamp": "2025-08-15T00:00:06Z",
+          "metadataReportedSha1": "c739e6d95509a6d9997f80f564315944e2c1ddc2",
+          "metadataReportedBytes": 724243920,
+          "metadataReportedDurationSeconds": 3772.1029791666665,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 10,
+      "expectedCanonicalAyat": 109,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 10, Yunus (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 10, Yunus (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 168448925,
+          "descriptionRevisionId": 1120738558,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_10,_Yunus_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1120738558",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Chapter_10%2C_Yunus_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-06-24T19:14:50Z",
+          "metadataReportedSha1": "e6b61eaa42d3e54c7b4130d65ab29515582a952f",
+          "metadataReportedBytes": 50154422,
+          "metadataReportedDurationSeconds": 2818.8480009230702,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 11,
+      "expectedCanonicalAyat": 123,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 11, Hud (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 11, Hud (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 167043235,
+          "descriptionRevisionId": 1299686551,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_11,_Hud_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1299686551",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Chapter_11%2C_Hud_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-06-07T14:30:32Z",
+          "metadataReportedSha1": "233872aae75febcde4d1d61cb22921b7da834322",
+          "metadataReportedBytes": 53630340,
+          "metadataReportedDurationSeconds": 3029.0400522761397,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 12,
+      "expectedCanonicalAyat": 111,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 12, Yusuf (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 12, Yusuf (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 166079174,
+          "descriptionRevisionId": 1302570492,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_12,_Yusuf_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1302570492",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Chapter_12%2C_Yusuf_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-05-26T17:08:04Z",
+          "metadataReportedSha1": "280d99530a1d30dbaad9d0149440e7c65a9f94e7",
+          "metadataReportedBytes": 50654966,
+          "metadataReportedDurationSeconds": 2790.1920389643615,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 13,
+      "expectedCanonicalAyat": 43,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 13, Ar-Ra'd (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 13, Ar-Ra'd (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 164839824,
+          "descriptionRevisionId": 1302570532,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_13,_Ar-Ra%27d_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1302570532",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Chapter_13%2C_Ar-Ra%27d_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-05-06T19:49:38Z",
+          "metadataReportedSha1": "b55ae6f923e7f2d2d709a66454bba8711fa0d8f2",
+          "metadataReportedBytes": 22703278,
+          "metadataReportedDurationSeconds": 1316.9520425701505,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 14,
+      "expectedCanonicalAyat": 52,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 14, Ibrahim (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 14, Ibrahim (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 163927567,
+          "descriptionRevisionId": 1302570584,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_14,_Ibrahim_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1302570584",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Chapter_14%2C_Ibrahim_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-04-21T17:03:19Z",
+          "metadataReportedSha1": "01e3dbc7518364eeb8ff8ba22535f0e04686dddb",
+          "metadataReportedBytes": 24199384,
+          "metadataReportedDurationSeconds": 1361.3040354535583,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 15,
+      "expectedCanonicalAyat": 99,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 15, Al-Hijr (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 15, Al-Hijr (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 162874912,
+          "descriptionRevisionId": 1302570684,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_15,_Al-Hijr_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1302570684",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Chapter_15%2C_Al-Hijr_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-03-29T01:18:42Z",
+          "metadataReportedSha1": "74880bea03ce8b9c7b35d79f89ddd035279b6d70",
+          "metadataReportedBytes": 19501981,
+          "metadataReportedDurationSeconds": 1079.4960314799775,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 16,
+      "expectedCanonicalAyat": 128,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 16, An-Nahl (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 16, An-Nahl (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 162798245,
+          "descriptionRevisionId": 1302570771,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_16,_An-Nahl_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1302570771",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Chapter_16%2C_An-Nahl_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-03-25T18:48:23Z",
+          "metadataReportedSha1": "2853e18288e213917aca43974972a812334b906b",
+          "metadataReportedBytes": 56172301,
+          "metadataReportedDurationSeconds": 3064.7760478271834,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 17,
+      "expectedCanonicalAyat": 111,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 17, Al-Isra (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 17, Al-Isra (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 160860372,
+          "descriptionRevisionId": 1302570811,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_17,_Al-Isra_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1302570811",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Chapter_17%2C_Al-Isra_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-02-28T20:25:08Z",
+          "metadataReportedSha1": "5d859dfb57e09de1bc04cd05e6d23ff546e8c661",
+          "metadataReportedBytes": 40680901,
+          "metadataReportedDurationSeconds": 2281.464052722215,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 18,
+      "expectedCanonicalAyat": 110,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 18, Al-Kahf (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 18, Al-Kahf (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 159127101,
+          "descriptionRevisionId": 1302570894,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_18,_Al-Kahf_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1302570894",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Chapter_18%2C_Al-Kahf_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-02-04T21:27:24Z",
+          "metadataReportedSha1": "9e9f54437e5f3dade4983ce04c95629378795ebe",
+          "metadataReportedBytes": 42956071,
+          "metadataReportedDurationSeconds": 2360.352042392735,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 19,
+      "expectedCanonicalAyat": 98,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 19, Maryam (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 19, Maryam (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 157767868,
+          "descriptionRevisionId": 1302570927,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_19,_Maryam_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1302570927",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Chapter_19%2C_Maryam_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-01-10T20:20:58Z",
+          "metadataReportedSha1": "d652f0dc100939a76a1b884969e7de39741dfb9d",
+          "metadataReportedBytes": 27187617,
+          "metadataReportedDurationSeconds": 1431.9840345148727,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 20,
+      "expectedCanonicalAyat": 135,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 20, Ta-Ha (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 20, Ta-Ha (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 157574341,
+          "descriptionRevisionId": 1302570439,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_20,_Ta-Ha_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1302570439",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Chapter_20%2C_Ta-Ha_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-01-06T03:56:59Z",
+          "metadataReportedSha1": "418b359063688cfbfcbe52121e89fb6228a5555c",
+          "metadataReportedBytes": 36174439,
+          "metadataReportedDurationSeconds": 1971.0960246857392,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 21,
+      "expectedCanonicalAyat": 112,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 21, Al-Anbiya (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 21, Al-Anbiya (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 156896716,
+          "descriptionRevisionId": 1308950432,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_21,_Al-Anbiya_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1308950432",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Chapter_21%2C_Al-Anbiya_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2024-12-19T17:05:12Z",
+          "metadataReportedSha1": "0710e2e2ba3f04be2c66aa1767b151829b3faef1",
+          "metadataReportedBytes": 35353958,
+          "metadataReportedDurationSeconds": 2030.9159603263515,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 22,
+      "expectedCanonicalAyat": 78,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 22, Al-Hajj (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 22, Al-Hajj (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 156258494,
+          "descriptionRevisionId": 1308950390,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_22,_Al-Hajj_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1308950390",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Chapter_22%2C_Al-Hajj_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2024-12-04T23:01:09Z",
+          "metadataReportedSha1": "ef06f42f29c97898921707c3ccf8cd0491665f33",
+          "metadataReportedBytes": 37816015,
+          "metadataReportedDurationSeconds": 2087.6640403803854,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 23,
+      "expectedCanonicalAyat": 118,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 23, Al-Muʼminun (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 23, Al-Muʼminun (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 155213737,
+          "descriptionRevisionId": 1308950493,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_23,_Al-Mu%CA%BCminun_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1308950493",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Chapter_23%2C_Al-Mu%CA%BCminun_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2024-11-15T19:15:10Z",
+          "metadataReportedSha1": "f4b9a3c1143c24d73deb5f9e18030c1206bd9ec6",
+          "metadataReportedBytes": 30081875,
+          "metadataReportedDurationSeconds": 1613.9520171827255,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 24,
+      "expectedCanonicalAyat": 64,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 24, An-Nur (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 24, An-Nur (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 155081359,
+          "descriptionRevisionId": 1308950527,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_24,_An-Nur_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1308950527",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Chapter_24%2C_An-Nur_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2024-11-10T22:07:06Z",
+          "metadataReportedSha1": "cbd8043bfddd1b9d592ecc990dc654c7fbdaaa03",
+          "metadataReportedBytes": 40999038,
+          "metadataReportedDurationSeconds": 2189.54402098002,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 25,
+      "expectedCanonicalAyat": 77,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 25, Al-Furqan (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 25, Al-Furqan (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 154840197,
+          "descriptionRevisionId": 1308950577,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_25,_Al-Furqan_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1308950577",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Chapter_25%2C_Al-Furqan_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2024-11-03T15:06:02Z",
+          "metadataReportedSha1": "65c10885d8c85a81a744ddd2deca148cb364c6d2",
+          "metadataReportedBytes": 25859361,
+          "metadataReportedDurationSeconds": 1334.6640513795255,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 26,
+      "expectedCanonicalAyat": 227,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 26, Ash-Shu'ara (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 26, Ash-Shu'ara (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 154779786,
+          "descriptionRevisionId": 1308950649,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_26,_Ash-Shu%27ara_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1308950649",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Chapter_26%2C_Ash-Shu%27ara_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2024-11-01T14:02:03Z",
+          "metadataReportedSha1": "97098c49599e4575d30f31fff7d700c11ec4d7e9",
+          "metadataReportedBytes": 37780785,
+          "metadataReportedDurationSeconds": 2070.912046029153,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 27,
+      "expectedCanonicalAyat": 93,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 27, An-Naml (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 27, An-Naml (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 154506068,
+          "descriptionRevisionId": 1308950705,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_27,_An-Naml_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1308950705",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Chapter_27%2C_An-Naml_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2024-10-28T14:52:39Z",
+          "metadataReportedSha1": "2db2cdd2967fdb5aba31abd7a538fd2f399b24b7",
+          "metadataReportedBytes": 35285335,
+          "metadataReportedDurationSeconds": 1869.9600457563865,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 28,
+      "expectedCanonicalAyat": 88,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 28, Al-Qasas (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 28, Al-Qasas (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 154260330,
+          "descriptionRevisionId": 1324452369,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_28,_Al-Qasas_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1324452369",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Chapter_28%2C_Al-Qasas_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-12-25T16:46:22Z",
+          "metadataReportedSha1": "f4b9bd4f9cf97819256f6e33ee0d98479f6cd4d7",
+          "metadataReportedBytes": 84657692,
+          "metadataReportedDurationSeconds": 2116.4408,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 29,
+      "expectedCanonicalAyat": 69,
+      "status": "quarantined",
+      "reason": "Earlier take, reciter indicates future re-recording; no independent qualified review.",
+      "provisionalSelection": "File:Chapter 29, Al-Ankabut (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 29, Al-Ankabut (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 153409625,
+          "descriptionRevisionId": 1308950752,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_29,_Al-Ankabut_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1308950752",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chapter_29%2C_Al-Ankabut_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2024-10-13T18:59:44Z",
+          "metadataReportedSha1": "392f0c82168da39164073c3a24af51400bc4d0d5",
+          "metadataReportedBytes": 30405777,
+          "metadataReportedDurationSeconds": 1698.063715057236,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 30,
+      "expectedCanonicalAyat": 60,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 30, Ar-Rum (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 30, Ar-Rum (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 153354649,
+          "descriptionRevisionId": 1318698980,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_30,_Ar-Rum_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318698980",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Chapter_30%2C_Ar-Rum_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-12-17T01:26:37Z",
+          "metadataReportedSha1": "9abbf72d9ca721251f6bc94dc3a1e0b12d3be986",
+          "metadataReportedBytes": 49904386,
+          "metadataReportedDurationSeconds": 1247.60815,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 31,
+      "expectedCanonicalAyat": 34,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 31, Luqman (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 31, Luqman (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 153324824,
+          "descriptionRevisionId": 1316493088,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_31,_Luqman_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1316493088",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Chapter_31%2C_Luqman_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-12-14T01:24:10Z",
+          "metadataReportedSha1": "c5bc9fccdc0a980ff6ff4cf4e8ee32400d059e20",
+          "metadataReportedBytes": 30880974,
+          "metadataReportedDurationSeconds": 772.02285,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 32,
+      "expectedCanonicalAyat": 30,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 32, As-Sajdah (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 32, As-Sajdah (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 153283567,
+          "descriptionRevisionId": 1314991988,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_32,_As-Sajdah_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1314991988",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Chapter_32%2C_As-Sajdah_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-12-11T22:39:13Z",
+          "metadataReportedSha1": "73da2de07faed411e02eed128cef14f4cbb86e05",
+          "metadataReportedBytes": 22824811,
+          "metadataReportedDurationSeconds": 570.618775,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 33,
+      "expectedCanonicalAyat": 73,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 33, Al-Ahzab (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 33, Al-Ahzab (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 153253580,
+          "descriptionRevisionId": 1307652630,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_33,_Al-Ahzab_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1307652630",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Chapter_33%2C_Al-Ahzab_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-11-27T16:19:22Z",
+          "metadataReportedSha1": "9f4bfe6b864478e53e007e9cd0d299d03f1f4778",
+          "metadataReportedBytes": 78875227,
+          "metadataReportedDurationSeconds": 1971.879175,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 34,
+      "expectedCanonicalAyat": 54,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 34, Saba (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 34, Saba (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 153208646,
+          "descriptionRevisionId": 1303806563,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_34,_Saba_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1303806563",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Chapter_34%2C_Saba_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-11-20T12:36:08Z",
+          "metadataReportedSha1": "973d9550c8e0a2e90339b25b9dfcd31d6748f6f4",
+          "metadataReportedBytes": 47295276,
+          "metadataReportedDurationSeconds": 1182.3804,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 35,
+      "expectedCanonicalAyat": 45,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 35, Fatir (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 35, Fatir (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 153153452,
+          "descriptionRevisionId": 1302234184,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_35,_Fatir_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1302234184",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Chapter_35%2C_Fatir_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-11-17T00:54:42Z",
+          "metadataReportedSha1": "36c2417bd4249f75e25a5d763bc0342998fdb392",
+          "metadataReportedBytes": 43685153,
+          "metadataReportedDurationSeconds": 1092.127325,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 36,
+      "expectedCanonicalAyat": 83,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 36, Ya-Sin (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 36, Ya-Sin (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 153134805,
+          "descriptionRevisionId": 1300928698,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_36,_Ya-Sin_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1300928698",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Chapter_36%2C_Ya-Sin_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-11-13T21:28:36Z",
+          "metadataReportedSha1": "8f168a17c6ad05f16f69b886c2afaa16933c4ef0",
+          "metadataReportedBytes": 47487537,
+          "metadataReportedDurationSeconds": 1187.186925,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 37,
+      "expectedCanonicalAyat": 182,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 37, As-Saaffat (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 37, As-Saaffat (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 203271595,
+          "descriptionRevisionId": 1301607093,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_37,_As-Saaffat_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1301607093",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Chapter_37%2C_As-Saaffat_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-11-15T18:13:12Z",
+          "metadataReportedSha1": "480339e92c354b18628ff2786b9e9d8e8f7258ba",
+          "metadataReportedBytes": 61007472,
+          "metadataReportedDurationSeconds": 1525.1853,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 38,
+      "expectedCanonicalAyat": 88,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 38, Sad (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 38, Sad (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 203125952,
+          "descriptionRevisionId": 1299976754,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_38,_Sad_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1299976754",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Chapter_38%2C_Sad_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-11-12T02:02:49Z",
+          "metadataReportedSha1": "3b132dbd2a2f6b65bf293cc521d6de03abe7a94d",
+          "metadataReportedBytes": 46534588,
+          "metadataReportedDurationSeconds": 1163.36325,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 39,
+      "expectedCanonicalAyat": 75,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 39, Az-Zumar (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 39, Az-Zumar (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 202976563,
+          "descriptionRevisionId": 1297986876,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_39,_Az-Zumar_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1297986876",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Chapter_39%2C_Az-Zumar_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-11-08T21:53:15Z",
+          "metadataReportedSha1": "bb884c3b640e7e60def48e07b22c911d07b3bc32",
+          "metadataReportedBytes": 66472286,
+          "metadataReportedDurationSeconds": 1661.8057,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 40,
+      "expectedCanonicalAyat": 85,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 40, Ghafir (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 40, Ghafir (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 202719217,
+          "descriptionRevisionId": 1297731225,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_40,_Ghafir_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1297731225",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Chapter_40%2C_Ghafir_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-11-03T02:03:15Z",
+          "metadataReportedSha1": "c652b5ff0cf5aa8dec14644b7a6dff38ff1135fe",
+          "metadataReportedBytes": 70368711,
+          "metadataReportedDurationSeconds": 1759.216325,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 41,
+      "expectedCanonicalAyat": 54,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 41, Fussilat (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 41, Fussilat (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 202626500,
+          "descriptionRevisionId": 1294899807,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_41,_Fussilat_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1294899807",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Chapter_41%2C_Fussilat_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-11-02T01:06:58Z",
+          "metadataReportedSha1": "840021a1a5b19dd8cd5b3f769dbad621d96eb31f",
+          "metadataReportedBytes": 45693445,
+          "metadataReportedDurationSeconds": 1142.334675,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 42,
+      "expectedCanonicalAyat": 53,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 42, Ash-Shura (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 42, Ash-Shura (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 202609819,
+          "descriptionRevisionId": 1317758908,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_42,_Ash-Shura_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317758908",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Chapter_42%2C_Ash-Shura_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-11-01T20:58:23Z",
+          "metadataReportedSha1": "56f4c8cd21521fb44652865951ef871cb35f92cc",
+          "metadataReportedBytes": 50066343,
+          "metadataReportedDurationSeconds": 1251.657125,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 43,
+      "expectedCanonicalAyat": 89,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 43, Az-Zukhruf (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 43, Az-Zukhruf (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 202566522,
+          "descriptionRevisionId": 1317655438,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_43,_Az-Zukhruf_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317655438",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Chapter_43%2C_Az-Zukhruf_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-11-01T02:32:24Z",
+          "metadataReportedSha1": "5627fda550b6389b5495ce0312fc083bee316ba9",
+          "metadataReportedBytes": 50883454,
+          "metadataReportedDurationSeconds": 1272.0849,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 44,
+      "expectedCanonicalAyat": 59,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 44, Ad-Dukhan (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 44, Ad-Dukhan (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 202185139,
+          "descriptionRevisionId": 1317655595,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_44,_Ad-Dukhan_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317655595",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Chapter_44%2C_Ad-Dukhan_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-10-24T16:33:54Z",
+          "metadataReportedSha1": "12465793ab300e6a3538d6e8d14493cdeb59739a",
+          "metadataReportedBytes": 22859290,
+          "metadataReportedDurationSeconds": 571.4808,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 45,
+      "expectedCanonicalAyat": 37,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 45, Al-Jathiya (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 45, Al-Jathiya (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 201979094,
+          "descriptionRevisionId": 1317655924,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_45,_Al-Jathiya_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317655924",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Chapter_45%2C_Al-Jathiya_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-10-18T21:35:06Z",
+          "metadataReportedSha1": "045dd36e0e0c9d31724f8eb329054e8890c802f4",
+          "metadataReportedBytes": 29360645,
+          "metadataReportedDurationSeconds": 734.014675,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 46,
+      "expectedCanonicalAyat": 35,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 46, Al-Ahqaf (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 46, Al-Ahqaf (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 201918330,
+          "descriptionRevisionId": 1317655278,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_46,_Al-Ahqaf_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317655278",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Chapter_46%2C_Al-Ahqaf_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-10-17T23:46:36Z",
+          "metadataReportedSha1": "9d83ad55eac5fc7344963d751c23adfeedf57971",
+          "metadataReportedBytes": 41125151,
+          "metadataReportedDurationSeconds": 1028.127325,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 47,
+      "expectedCanonicalAyat": 38,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 47, Muhammad (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 47, Muhammad (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 201900178,
+          "descriptionRevisionId": 1297731260,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_47,_Muhammad_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1297731260",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Chapter_47%2C_Muhammad_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-10-17T16:21:46Z",
+          "metadataReportedSha1": "ac7921d81ec5066a6a233bc1956ee813d195448e",
+          "metadataReportedBytes": 34937266,
+          "metadataReportedDurationSeconds": 873.4302,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 48,
+      "expectedCanonicalAyat": 29,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 48, Al-Fath (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 48, Al-Fath (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 201789703,
+          "descriptionRevisionId": 1317655119,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_48,_Al-Fath_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317655119",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Chapter_48%2C_Al-Fath_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-10-15T14:32:31Z",
+          "metadataReportedSha1": "7856a7d267a30d56130d9307a4cd1d5839ea41a7",
+          "metadataReportedBytes": 33955062,
+          "metadataReportedDurationSeconds": 848.8751,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 49,
+      "expectedCanonicalAyat": 18,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 49, Al-Hujurat (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 49, Al-Hujurat (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 201710289,
+          "descriptionRevisionId": 1317656107,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_49,_Al-Hujurat_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317656107",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Chapter_49%2C_Al-Hujurat_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-10-13T23:50:38Z",
+          "metadataReportedSha1": "7fbe82fb3d1c30fb149908014426d5d99ba5a8cf",
+          "metadataReportedBytes": 22341021,
+          "metadataReportedDurationSeconds": 558.524075,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 50,
+      "expectedCanonicalAyat": 45,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 50, Qaf (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 50, Qaf (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 201710288,
+          "descriptionRevisionId": 1317656722,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_50,_Qaf_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317656722",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Chapter_50%2C_Qaf_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-10-13T23:50:39Z",
+          "metadataReportedSha1": "3e7636df27d773a7818f642d59e7cc8be337f391",
+          "metadataReportedBytes": 23104841,
+          "metadataReportedDurationSeconds": 577.619575,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 51,
+      "expectedCanonicalAyat": 60,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 51, Adh-Dhariyat (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 51, Adh-Dhariyat (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 201183645,
+          "descriptionRevisionId": 1317656995,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_51,_Adh-Dhariyat_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317656995",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Chapter_51%2C_Adh-Dhariyat_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-10-06T20:21:29Z",
+          "metadataReportedSha1": "65b4a076bdaf458aeb767b1dfd44986294d8e056",
+          "metadataReportedBytes": 21982621,
+          "metadataReportedDurationSeconds": 549.564075,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 52,
+      "expectedCanonicalAyat": 49,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 52, At-Tur (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 52, At-Tur (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115449980,
+          "descriptionRevisionId": 1318720752,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_52,_At-Tur_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318720752",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Chapter_52%2C_At-Tur_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-10-06T00:13:54Z",
+          "metadataReportedSha1": "8fd686bc7310920d3880e39187a123ce3cc11709",
+          "metadataReportedBytes": 19668172,
+          "metadataReportedDurationSeconds": 491.70285,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 53,
+      "expectedCanonicalAyat": 62,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 53, An-Najm (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 53, An-Najm (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 201082804,
+          "descriptionRevisionId": 1317657174,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_53,_An-Najm_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317657174",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Chapter_53%2C_An-Najm_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-10-05T16:54:11Z",
+          "metadataReportedSha1": "a39f5fea63ba0334dcebdfcbeb6f1b18bdb40fd7",
+          "metadataReportedBytes": 21490474,
+          "metadataReportedDurationSeconds": 537.2604,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 54,
+      "expectedCanonicalAyat": 55,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 54, Al-Qamar (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 54, Al-Qamar (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 201082873,
+          "descriptionRevisionId": 1317657364,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_54,_Al-Qamar_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317657364",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Chapter_54%2C_Al-Qamar_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-10-05T16:55:08Z",
+          "metadataReportedSha1": "fe0cce5a13751c3147e68d6333cfb9ac4f36f9bd",
+          "metadataReportedBytes": 22208319,
+          "metadataReportedDurationSeconds": 555.206525,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 55,
+      "expectedCanonicalAyat": 78,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 55, Ar-Rahman (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 55, Ar-Rahman (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 200860374,
+          "descriptionRevisionId": 1302488073,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_55,_Ar-Rahman_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1302488073",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Chapter_55%2C_Ar-Rahman_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-10-02T22:57:07Z",
+          "metadataReportedSha1": "eb1ac7c81311eca5b6e27f708db890189f075e49",
+          "metadataReportedBytes": 27333543,
+          "metadataReportedDurationSeconds": 683.337125,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 56,
+      "expectedCanonicalAyat": 96,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 56, Al-Waqi'a (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 56, Al-Waqi'a (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 200781159,
+          "descriptionRevisionId": 1317657829,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_56,_Al-Waqi%27a_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317657829",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Chapter_56%2C_Al-Waqi%27a_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-10-01T23:05:05Z",
+          "metadataReportedSha1": "90fe4c792b9dcf2eac0750b09611c81f7aa8e4bf",
+          "metadataReportedBytes": 27335633,
+          "metadataReportedDurationSeconds": 683.389375,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 57,
+      "expectedCanonicalAyat": 29,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 57, Al-Hadid (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 57, Al-Hadid (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 200751864,
+          "descriptionRevisionId": 1317658033,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_57,_Al-Hadid_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317658033",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Chapter_57%2C_Al-Hadid_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-10-01T16:06:57Z",
+          "metadataReportedSha1": "e390a5b51de764ae868cc1778964d7bfe7c8dcc8",
+          "metadataReportedBytes": 31145331,
+          "metadataReportedDurationSeconds": 778.631825,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 58,
+      "expectedCanonicalAyat": 22,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 58, Al-Mujadila (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 58, Al-Mujadila (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 200604992,
+          "descriptionRevisionId": 1317658170,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_58,_Al-Mujadila_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317658170",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Chapter_58%2C_Al-Mujadila_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-29T20:23:47Z",
+          "metadataReportedSha1": "0417b98a95d8c7b295df2d8cefec83d0d345536d",
+          "metadataReportedBytes": 28022131,
+          "metadataReportedDurationSeconds": 700.551825,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 59,
+      "expectedCanonicalAyat": 24,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 59, Al-Hashr (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 59, Al-Hashr (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 195020346,
+          "descriptionRevisionId": 1317658379,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_59,_Al-Hashr_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317658379",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Chapter_59%2C_Al-Hashr_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-07-06T00:40:34Z",
+          "metadataReportedSha1": "6525cd65f0af868c499eda829ae72eb937487a77",
+          "metadataReportedBytes": 28964629,
+          "metadataReportedDurationSeconds": 724.114275,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 60,
+      "expectedCanonicalAyat": 13,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 60, Al-Mumtahanah (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 60, Al-Mumtahanah (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 186943384,
+          "descriptionRevisionId": 1317659492,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_60,_Al-Mumtahanah_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317659492",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Chapter_60%2C_Al-Mumtahanah_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-03-24T23:23:46Z",
+          "metadataReportedSha1": "d267bc4cb4e4b1c3980fb058123325714acc54b4",
+          "metadataReportedBytes": 23533102,
+          "metadataReportedDurationSeconds": 588.0947174840371,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 61,
+      "expectedCanonicalAyat": 14,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 61, As-Saff (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 61, As-Saff (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 190352621,
+          "descriptionRevisionId": 1317659911,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_61,_As-Saff_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317659911",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Chapter_61%2C_As-Saff_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-04-25T14:21:48Z",
+          "metadataReportedSha1": "c131a44f0d4c5360ac4f62b550d8c6df9506cc29",
+          "metadataReportedBytes": 9134556,
+          "metadataReportedDurationSeconds": 380.60408333333334,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 62,
+      "expectedCanonicalAyat": 11,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 62, Al-Jumu'ah (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 62, Al-Jumu'ah (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 190622554,
+          "descriptionRevisionId": 1317660301,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_62,_Al-Jumu%27ah_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1317660301",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Chapter_62%2C_Al-Jumu%27ah_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-04-28T14:09:38Z",
+          "metadataReportedSha1": "b0ad66b7fa5576be3e1860d2c2d0501401d82d4f",
+          "metadataReportedBytes": 6841213,
+          "metadataReportedDurationSeconds": 285.048125,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 63,
+      "expectedCanonicalAyat": 11,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 63, Al-Munafiqun (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 63, Al-Munafiqun (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115456200,
+          "descriptionRevisionId": 1318723070,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_63,_Al-Munafiqun_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318723070",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Chapter_63%2C_Al-Munafiqun_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-05-05T14:48:25Z",
+          "metadataReportedSha1": "24608624e997c3ce398d0c09f2b8805db9f93e6e",
+          "metadataReportedBytes": 7043715,
+          "metadataReportedDurationSeconds": 293.4857083333333,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 64,
+      "expectedCanonicalAyat": 18,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 64, At-Taghabun (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 64, At-Taghabun (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115450848,
+          "descriptionRevisionId": 1318722786,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_64,_At-Taghabun_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318722786",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Chapter_64%2C_At-Taghabun_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-04-21T16:34:09Z",
+          "metadataReportedSha1": "2ee3a1778784d08fe277dae2a4ec5ffd7e622692",
+          "metadataReportedBytes": 10179036,
+          "metadataReportedDurationSeconds": 424.1240833333333,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 65,
+      "expectedCanonicalAyat": 12,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 65, At-Talaq (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 65, At-Talaq (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 189670688,
+          "descriptionRevisionId": 1297731389,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_65,_At-Talaq_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1297731389",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Chapter_65%2C_At-Talaq_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-04-19T01:25:14Z",
+          "metadataReportedSha1": "747996b8ec71c17f16ce72931c19cce6b53ee52d",
+          "metadataReportedBytes": 11160822,
+          "metadataReportedDurationSeconds": 465.03183333333334,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 66,
+      "expectedCanonicalAyat": 12,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 66, At-Tahrim (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 66, At-Tahrim (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 186322473,
+          "descriptionRevisionId": 1281131079,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_66,_At-Tahrim_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1281131079",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Chapter_66%2C_At-Tahrim_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-27T19:51:36Z",
+          "metadataReportedSha1": "756df9984f8844dfd632b4b660d7d325458acede",
+          "metadataReportedBytes": 17000547,
+          "metadataReportedDurationSeconds": 425.012225,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 67,
+      "expectedCanonicalAyat": 30,
+      "status": "quarantined",
+      "reason": "Reciter acknowledges quality concern; replacement planned.",
+      "provisionalSelection": "File:Chapter 67, Al-Mulk (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 67, Al-Mulk (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 165612838,
+          "descriptionRevisionId": 1233397367,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_67,_Al-Mulk_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1233397367",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Chapter_67%2C_Al-Mulk_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-05-19T18:08:39Z",
+          "metadataReportedSha1": "1dcc55b815e896ef3ee5a2423cf929509d1add78",
+          "metadataReportedBytes": 8729701,
+          "metadataReportedDurationSeconds": 500.5200325291765,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 68,
+      "expectedCanonicalAyat": 52,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 68, Al-Qalam (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 68, Al-Qalam (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 185300508,
+          "descriptionRevisionId": 1280666717,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_68,_Al-Qalam_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1280666717",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Chapter_68%2C_Al-Qalam_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-26T12:37:05Z",
+          "metadataReportedSha1": "3ebe6e5ec1959eb06a434ff66327dbdac21f8cf7",
+          "metadataReportedBytes": 17368351,
+          "metadataReportedDurationSeconds": 434.207325,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 69,
+      "expectedCanonicalAyat": 52,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 69, Al-Haqqa (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 69, Al-Haqqa (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 182057083,
+          "descriptionRevisionId": 1260056668,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_69,_Al-Haqqa_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1260056668",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Chapter_69%2C_Al-Haqqa_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-01-19T00:56:45Z",
+          "metadataReportedSha1": "0fd0b51e1ea9010027716e15e5e09738a3a59154",
+          "metadataReportedBytes": 7434768,
+          "metadataReportedDurationSeconds": 464.6139382291732,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 70,
+      "expectedCanonicalAyat": 44,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 70, Al-Maarij (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 70, Al-Maarij (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 116315300,
+          "descriptionRevisionId": 1318722569,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_70,_Al-Maarij_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318722569",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Chapter_70%2C_Al-Maarij_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-11-28T22:29:28Z",
+          "metadataReportedSha1": "fb4de7b739a42440960a93e34947d798e1fdbc7e",
+          "metadataReportedBytes": 6559128,
+          "metadataReportedDurationSeconds": 419.1086221433905,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 71,
+      "expectedCanonicalAyat": 28,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 71, Nuh (Murattal) - Recitation of the Holy Qur'an.wav",
+      "files": [
+        {
+          "title": "File:Chapter 71, Nuh (Murattal) - Recitation of the Holy Qur'an.wav",
+          "pageId": 178141052,
+          "descriptionRevisionId": 1120739950,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_71,_Nuh_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.wav",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1120739950",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Chapter_71%2C_Nuh_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.wav",
+          "latestUploadTimestamp": "2025-11-09T15:15:54Z",
+          "metadataReportedSha1": "fbcd42a8a43be2a186127d2a0bbe16a60a708eea",
+          "metadataReportedBytes": 66510670,
+          "metadataReportedDurationSeconds": 377.04417233560093,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 72,
+      "expectedCanonicalAyat": 28,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 72, Al-Jinn (Murattal) - Recitation of the Holy Qur'an.wav",
+      "files": [
+        {
+          "title": "File:Chapter 72, Al-Jinn (Murattal) - Recitation of the Holy Qur'an.wav",
+          "pageId": 174375200,
+          "descriptionRevisionId": 1120739956,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_72,_Al-Jinn_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.wav",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1120739956",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Chapter_72%2C_Al-Jinn_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.wav",
+          "latestUploadTimestamp": "2025-09-04T13:13:07Z",
+          "metadataReportedSha1": "f966cec7fcd662d7a9b5ace3984cb7f0967d5419",
+          "metadataReportedBytes": 74354510,
+          "metadataReportedDurationSeconds": 421.51038548752837,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 73,
+      "expectedCanonicalAyat": 20,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 73, Al-Muzzammil (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 73, Al-Muzzammil (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 200262362,
+          "descriptionRevisionId": 1309755125,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_73,_Al-Muzzammil_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1309755125",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Chapter_73%2C_Al-Muzzammil_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-26T02:00:32Z",
+          "metadataReportedSha1": "a14ddf3303858931a0f0c88593762d219bba67e1",
+          "metadataReportedBytes": 13348629,
+          "metadataReportedDurationSeconds": 333.714275,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 74,
+      "expectedCanonicalAyat": 56,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 74, Al-Muddaththir (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 74, Al-Muddaththir (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 200259110,
+          "descriptionRevisionId": 1289739338,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_74,_Al-Muddaththir_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1289739338",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Chapter_74%2C_Al-Muddaththir_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-26T00:45:06Z",
+          "metadataReportedSha1": "00af0afa07037601447901602c5a08845679e423",
+          "metadataReportedBytes": 15625443,
+          "metadataReportedDurationSeconds": 390.608975,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 75,
+      "expectedCanonicalAyat": 40,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 75, Al-Qiyama (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 75, Al-Qiyama (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 116002431,
+          "descriptionRevisionId": 1318718317,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_75,_Al-Qiyama_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318718317",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Chapter_75%2C_Al-Qiyama_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-26T01:30:28Z",
+          "metadataReportedSha1": "344947cda39d7560b023ffa28ae5953a9edbe176",
+          "metadataReportedBytes": 11642292,
+          "metadataReportedDurationSeconds": 291.0302,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 76,
+      "expectedCanonicalAyat": 31,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 76, Al-Insan (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 76, Al-Insan (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 116002432,
+          "descriptionRevisionId": 1318718189,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_76,_Al-Insan_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318718189",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Chapter_76%2C_Al-Insan_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-09-28T20:24:09Z",
+          "metadataReportedSha1": "dba98b4bea1b19844449000311150b5047ad3f6f",
+          "metadataReportedBytes": 11480208,
+          "metadataReportedDurationSeconds": 465.744,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 77,
+      "expectedCanonicalAyat": 50,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 77, Al-Mursalat (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 77, Al-Mursalat (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 200035278,
+          "descriptionRevisionId": 1297731408,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_77,_Al-Mursalat_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1297731408",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Chapter_77%2C_Al-Mursalat_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-23T00:32:18Z",
+          "metadataReportedSha1": "4d1b2dd4c14737226a7e54b9e9d43ee9703e9941",
+          "metadataReportedBytes": 12669445,
+          "metadataReportedDurationSeconds": 316.734675,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 78,
+      "expectedCanonicalAyat": 40,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 78, An-Naba (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 78, An-Naba (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115829328,
+          "descriptionRevisionId": 1318718055,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_78,_An-Naba_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318718055",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Chapter_78%2C_An-Naba_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-21T16:20:37Z",
+          "metadataReportedSha1": "6176a93956482360aeb618747e1b63df3336cc42",
+          "metadataReportedBytes": 12139682,
+          "metadataReportedDurationSeconds": 303.4906,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 79,
+      "expectedCanonicalAyat": 46,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 79, An-Nazi'at (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 79, An-Nazi'at (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115891467,
+          "descriptionRevisionId": 1318717958,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_79,_An-Nazi%27at_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318717958",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Chapter_79%2C_An-Nazi%27at_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-21T01:03:33Z",
+          "metadataReportedSha1": "e6ea38c398b0ffb626345d387661244798c7e1fe",
+          "metadataReportedBytes": 12034147,
+          "metadataReportedDurationSeconds": 300.852225,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 80,
+      "expectedCanonicalAyat": 42,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 80, Abasa (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 80, Abasa (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115917181,
+          "descriptionRevisionId": 1318717831,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_80,_Abasa_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318717831",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Chapter_80%2C_Abasa_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-20T00:54:48Z",
+          "metadataReportedSha1": "90aa16251bc9cf042bed616c635a757e794b7ec6",
+          "metadataReportedBytes": 9870164,
+          "metadataReportedDurationSeconds": 246.75265,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 81,
+      "expectedCanonicalAyat": 29,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 81, At-Takwir (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 81, At-Takwir (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115917182,
+          "descriptionRevisionId": 1318717717,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_81,_At-Takwir_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318717717",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Chapter_81%2C_At-Takwir_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-19T00:48:40Z",
+          "metadataReportedSha1": "6f35fdc43d70f01870b87e1ee73c57166dc78976",
+          "metadataReportedBytes": 7806490,
+          "metadataReportedDurationSeconds": 195.1608,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 82,
+      "expectedCanonicalAyat": 19,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 82, Al-Infitar (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 82, Al-Infitar (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115891466,
+          "descriptionRevisionId": 1318717622,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_82,_Al-Infitar_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318717622",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Chapter_82%2C_Al-Infitar_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-18T23:21:31Z",
+          "metadataReportedSha1": "e9c349feb848e80351040c91139fc1a69a64245f",
+          "metadataReportedBytes": 5856692,
+          "metadataReportedDurationSeconds": 146.390175,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 83,
+      "expectedCanonicalAyat": 36,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 83, Al-Mutaffifin (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 83, Al-Mutaffifin (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 199671545,
+          "descriptionRevisionId": 1297731418,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_83,_Al-Mutaffifin_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1297731418",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Chapter_83%2C_Al-Mutaffifin_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-17T12:21:51Z",
+          "metadataReportedSha1": "2eebc1c6b54b78cee0020de416c15677ff276f7e",
+          "metadataReportedBytes": 12972466,
+          "metadataReportedDurationSeconds": 324.3102,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 84,
+      "expectedCanonicalAyat": 25,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 84, Al-Inshiqaq (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 84, Al-Inshiqaq (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 199671329,
+          "descriptionRevisionId": 1297731433,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_84,_Al-Inshiqaq_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1297731433",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Chapter_84%2C_Al-Inshiqaq_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-17T12:17:15Z",
+          "metadataReportedSha1": "cd2ba9d869cc019b7ac8650f82a4132c9f3a9e4f",
+          "metadataReportedBytes": 8036368,
+          "metadataReportedDurationSeconds": 200.90775,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 85,
+      "expectedCanonicalAyat": 22,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 85, Al-Burooj (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 85, Al-Burooj (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115462063,
+          "descriptionRevisionId": 1318717455,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_85,_Al-Burooj_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318717455",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Chapter_85%2C_Al-Burooj_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-18T20:47:13Z",
+          "metadataReportedSha1": "4b4c02063174ebfba4057cc1eee5641b8d071083",
+          "metadataReportedBytes": 6983111,
+          "metadataReportedDurationSeconds": 174.576325,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 86,
+      "expectedCanonicalAyat": 17,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 86, At-Tariq (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 86, At-Tariq (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 199672144,
+          "descriptionRevisionId": 1297731435,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_86,_At-Tariq_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1297731435",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Chapter_86%2C_At-Tariq_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-17T12:33:42Z",
+          "metadataReportedSha1": "6b55b04424eac96f3fd7f512cd61ce4e5ab2b271",
+          "metadataReportedBytes": 4682245,
+          "metadataReportedDurationSeconds": 117.054675,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 87,
+      "expectedCanonicalAyat": 19,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 87, Al-Ala (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 87, Al-Ala (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+          "pageId": 199710592,
+          "descriptionRevisionId": 1284234647,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_87,_Al-Ala_(Murattal)_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1284234647",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Chapter_87%2C_Al-Ala_%28Murattal%29_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-18T01:03:07Z",
+          "metadataReportedSha1": "f3c323ac163dbab4ae2e5f0ce2aad5565b5814b5",
+          "metadataReportedBytes": 5047960,
+          "metadataReportedDurationSeconds": 126.19755,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        },
+        {
+          "title": "File:Chapter 87, Al-Ala (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 166748608,
+          "descriptionRevisionId": 1120740080,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_87,_Al-Ala_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1120740080",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Chapter_87%2C_Al-Ala_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-06-03T22:13:10Z",
+          "metadataReportedSha1": "99050852970d6f8b0e7d716c4e9daad88a4b3204",
+          "metadataReportedBytes": 2037228,
+          "metadataReportedDurationSeconds": 110.64004379020288,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 88,
+      "expectedCanonicalAyat": 26,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 88, Al-Ghashiyah (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 88, Al-Ghashiyah (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 199605834,
+          "descriptionRevisionId": 1277354849,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_88,_Al-Ghashiyah_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1277354849",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Chapter_88%2C_Al-Ghashiyah_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-16T12:35:48Z",
+          "metadataReportedSha1": "0c7582eba65cedbf3470ce173736f182d7785645",
+          "metadataReportedBytes": 6314376,
+          "metadataReportedDurationSeconds": 157.85795,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 89,
+      "expectedCanonicalAyat": 30,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 89. Al-Fajr (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 89. Al-Fajr (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 199579628,
+          "descriptionRevisionId": 1277193992,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_89._Al-Fajr_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1277193992",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Chapter_89._Al-Fajr_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-16T02:13:53Z",
+          "metadataReportedSha1": "ba4b06156eb1032a29f2a3ccd68630a57226da05",
+          "metadataReportedBytes": 9597445,
+          "metadataReportedDurationSeconds": 239.934675,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 90,
+      "expectedCanonicalAyat": 20,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 90, Al-Balad (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 90, Al-Balad (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 199451738,
+          "descriptionRevisionId": 1297731459,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_90,_Al-Balad_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1297731459",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Chapter_90%2C_Al-Balad_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-14T00:57:48Z",
+          "metadataReportedSha1": "a80b424a800c11c07fd0bc796b3835daf24ecbf0",
+          "metadataReportedBytes": 5968515,
+          "metadataReportedDurationSeconds": 149.211425,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 91,
+      "expectedCanonicalAyat": 15,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 91, Ash-Shams (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 91, Ash-Shams (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 140195248,
+          "descriptionRevisionId": 1276199118,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_91,_Ash-Shams_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1276199118",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Chapter_91%2C_Ash-Shams_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-14T01:00:08Z",
+          "metadataReportedSha1": "e8d23659c3dd277d50e23ba81311f909a212a372",
+          "metadataReportedBytes": 4356237,
+          "metadataReportedDurationSeconds": 108.904475,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": false,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 92,
+      "expectedCanonicalAyat": 21,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 92, Al-Layl (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 92, Al-Layl (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 141661410,
+          "descriptionRevisionId": 1312643408,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_92,_Al-Layl_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1312643408",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Chapter_92%2C_Al-Layl_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-14T00:58:33Z",
+          "metadataReportedSha1": "788286a5b8daa60b33d589eb1fbb912b47f5ca15",
+          "metadataReportedBytes": 5913135,
+          "metadataReportedDurationSeconds": 147.826925,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": false,
+          "descriptionExplicitMurattal": false
+        }
+      ]
+    },
+    {
+      "surah": 93,
+      "expectedCanonicalAyat": 11,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 93, Ad-Dhuha (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 93, Ad-Dhuha (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115818839,
+          "descriptionRevisionId": 1318717303,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_93,_Ad-Dhuha_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318717303",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Chapter_93%2C_Ad-Dhuha_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-14T00:56:23Z",
+          "metadataReportedSha1": "c4fed3abffded907dd78c7c8cb2cf19374ee15c0",
+          "metadataReportedBytes": 3296711,
+          "metadataReportedDurationSeconds": 82.416325,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 94,
+      "expectedCanonicalAyat": 8,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 94, Ash-Sharh (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 94, Ash-Sharh (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 199451829,
+          "descriptionRevisionId": 1297731465,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_94,_Ash-Sharh_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1297731465",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Chapter_94%2C_Ash-Sharh_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-14T01:01:22Z",
+          "metadataReportedSha1": "6f8a47b0b1f8f6c0b50f651ca707f678f733117c",
+          "metadataReportedBytes": 2034474,
+          "metadataReportedDurationSeconds": 50.8604,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 95,
+      "expectedCanonicalAyat": 8,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 95, At-Tin (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 95, At-Tin (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115719793,
+          "descriptionRevisionId": 1318723301,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_95,_At-Tin_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318723301",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Chapter_95%2C_At-Tin_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-13T00:57:46Z",
+          "metadataReportedSha1": "199ab9a3af199ad790e53af9fc9bce2740ca1837",
+          "metadataReportedBytes": 3028172,
+          "metadataReportedDurationSeconds": 75.70285,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 96,
+      "expectedCanonicalAyat": 19,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 96, Al-Alaq (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 96, Al-Alaq (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+          "pageId": 126189383,
+          "descriptionRevisionId": 1318717043,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_96,_Al-Alaq_(Murattal)_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318717043",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Chapter_96%2C_Al-Alaq_%28Murattal%29_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-13T01:04:25Z",
+          "metadataReportedSha1": "eb2346bd0fa89fe45f5f54753fd4f1a0b6cb3d37",
+          "metadataReportedBytes": 5034376,
+          "metadataReportedDurationSeconds": 125.85795,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 97,
+      "expectedCanonicalAyat": 5,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 97, Al-Qadr (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 97, Al-Qadr (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115719794,
+          "descriptionRevisionId": 1318718726,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_97,_Al-Qadr_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318718726",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Chapter_97%2C_Al-Qadr_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-13T00:59:25Z",
+          "metadataReportedSha1": "7bb75a502f11473047299fdf544d1a2db5f68b36",
+          "metadataReportedBytes": 2105527,
+          "metadataReportedDurationSeconds": 52.636725,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 98,
+      "expectedCanonicalAyat": 8,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 98, Al-Bayyina (Murattal) v2- Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 98, Al-Bayyina (Murattal) v2- Recitation of the Holy Qur'an.mp3",
+          "pageId": 126119096,
+          "descriptionRevisionId": 1318722271,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_98,_Al-Bayyina_(Murattal)_v2-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318722271",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Chapter_98%2C_Al-Bayyina_%28Murattal%29_v2-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-13T01:05:42Z",
+          "metadataReportedSha1": "a3a6ded21ea5cc2b126730fcf379aaa1bc11ae86",
+          "metadataReportedBytes": 5927764,
+          "metadataReportedDurationSeconds": 148.19265,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 99,
+      "expectedCanonicalAyat": 8,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 99, Al-Zalzalah (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 99, Al-Zalzalah (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115691265,
+          "descriptionRevisionId": 1318722009,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_99,_Al-Zalzalah_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318722009",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Chapter_99%2C_Al-Zalzalah_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-13T00:54:30Z",
+          "metadataReportedSha1": "95867fc1aed64b9075b042e4f4a0cf3212ae3f01",
+          "metadataReportedBytes": 2870392,
+          "metadataReportedDurationSeconds": 71.75835,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 100,
+      "expectedCanonicalAyat": 11,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 100, Al-Adiyat (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 100, Al-Adiyat (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115719795,
+          "descriptionRevisionId": 1318718996,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_100,_Al-Adiyat_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318718996",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Chapter_100%2C_Al-Adiyat_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-06T21:00:54Z",
+          "metadataReportedSha1": "33aff7f8ead9b7f87d3aaa8d5e193688e2986224",
+          "metadataReportedBytes": 3159829,
+          "metadataReportedDurationSeconds": 78.994275,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 101,
+      "expectedCanonicalAyat": 11,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 101, Al-Qaria (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 101, Al-Qaria (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115563216,
+          "descriptionRevisionId": 1318716909,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_101,_Al-Qaria_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318716909",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Chapter_101%2C_Al-Qaria_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-06T20:54:10Z",
+          "metadataReportedSha1": "e8adb96b0450092d55fd52ec7e81952cc4058873",
+          "metadataReportedBytes": 2955029,
+          "metadataReportedDurationSeconds": 73.874275,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 102,
+      "expectedCanonicalAyat": 8,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 102, At-Takathur (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 102, At-Takathur (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115563215,
+          "descriptionRevisionId": 1326568616,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_102,_At-Takathur_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1326568616",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Chapter_102%2C_At-Takathur_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-06T20:55:18Z",
+          "metadataReportedSha1": "44914242ba1879733c92641aa263d83cbb8b9f17",
+          "metadataReportedBytes": 2353168,
+          "metadataReportedDurationSeconds": 58.82775,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 103,
+      "expectedCanonicalAyat": 3,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 103, Al-Asr (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 103, Al-Asr (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 151836244,
+          "descriptionRevisionId": 1299138208,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_103,_Al-Asr_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1299138208",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Chapter_103%2C_Al-Asr_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-06T20:51:20Z",
+          "metadataReportedSha1": "18855f2a18d7d71c92d671432ae8ab50277e1889",
+          "metadataReportedBytes": 1173478,
+          "metadataReportedDurationSeconds": 29.3355,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 104,
+      "expectedCanonicalAyat": 9,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 104, Al-Humazah (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 104, Al-Humazah (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 151031569,
+          "descriptionRevisionId": 1299138361,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_104,_Al-Humazah_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1299138361",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Chapter_104%2C_Al-Humazah_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-13T00:53:40Z",
+          "metadataReportedSha1": "4349a894852b7a5c3af7a62a1abc62db779d65ae",
+          "metadataReportedBytes": 2477511,
+          "metadataReportedDurationSeconds": 61.936325,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 105,
+      "expectedCanonicalAyat": 5,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 105, Al-Fil (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 105, Al-Fil (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115563214,
+          "descriptionRevisionId": 1318720514,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_105,_Al-Fil_(Murattal)_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318720514",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Chapter_105%2C_Al-Fil_%28Murattal%29_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-13T00:53:03Z",
+          "metadataReportedSha1": "74d782b63437b729c2d1050ca3af7e8ecbf871fe",
+          "metadataReportedBytes": 1901772,
+          "metadataReportedDurationSeconds": 47.54285,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        },
+        {
+          "title": "File:Chapter 105, Al-Fil (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 151819072,
+          "descriptionRevisionId": 1306714204,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_105,_Al-Fil_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1306714204",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Chapter_105%2C_Al-Fil_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-06T20:49:11Z",
+          "metadataReportedSha1": "42000be53d8b18f28bed411f82e0a504af329562",
+          "metadataReportedBytes": 1915356,
+          "metadataReportedDurationSeconds": 47.88245,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 106,
+      "expectedCanonicalAyat": 4,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 106, Quraysh (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 106, Quraysh (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 151031722,
+          "descriptionRevisionId": 1299138812,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_106,_Quraysh_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1299138812",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Chapter_106%2C_Quraysh_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-13T00:56:36Z",
+          "metadataReportedSha1": "4655bf53e2bd528bc159076480aa06af255a2253",
+          "metadataReportedBytes": 1592482,
+          "metadataReportedDurationSeconds": 39.8106,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        },
+        {
+          "title": "File:Chapter 106, Quraysh (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115529391,
+          "descriptionRevisionId": 1318721442,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_106,_Quraysh_(Murattal)_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318721442",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Chapter_106%2C_Quraysh_%28Murattal%29_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-06T20:43:26Z",
+          "metadataReportedSha1": "46602413d4474d7cbdfaf322fbf0a6bdc6d405e1",
+          "metadataReportedBytes": 1726229,
+          "metadataReportedDurationSeconds": 43.154275,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 107,
+      "expectedCanonicalAyat": 7,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 107, Al-Ma'un (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 107, Al-Ma'un (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 151780001,
+          "descriptionRevisionId": 1299138961,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_107,_Al-Ma%27un_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1299138961",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Chapter_107%2C_Al-Ma%27un_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-06T20:47:01Z",
+          "metadataReportedSha1": "b6bf6b9a30d07667aa8e3c740e3e6cba71418d1f",
+          "metadataReportedBytes": 2290474,
+          "metadataReportedDurationSeconds": 57.2604,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 108,
+      "expectedCanonicalAyat": 3,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 108, Al-Kawthar (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 108, Al-Kawthar (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 151773287,
+          "descriptionRevisionId": 1299686337,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_108,_Al-Kawthar_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1299686337",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Chapter_108%2C_Al-Kawthar_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-06T20:51:53Z",
+          "metadataReportedSha1": "8c4abee5124fcf5c87f126d0ff8ba2852cab4ccc",
+          "metadataReportedBytes": 1065854,
+          "metadataReportedDurationSeconds": 26.6449,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 109,
+      "expectedCanonicalAyat": 6,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 109, Al-Kafirun (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 109, Al-Kafirun (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 141781261,
+          "descriptionRevisionId": 1303449318,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_109,_Al-Kafirun_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1303449318",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Chapter_109%2C_Al-Kafirun_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-06T20:36:19Z",
+          "metadataReportedSha1": "1e0458e7df6d2528f19f84c252209de4f538b553",
+          "metadataReportedBytes": 2211062,
+          "metadataReportedDurationSeconds": 55.2751,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 110,
+      "expectedCanonicalAyat": 3,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 110, An-Nasr (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 110, An-Nasr (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+          "pageId": 199002344,
+          "descriptionRevisionId": 1299686704,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_110,_An-Nasr_(Murattal)_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1299686704",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Chapter_110%2C_An-Nasr_%28Murattal%29_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-06T20:39:28Z",
+          "metadataReportedSha1": "508707f570a836dc979ad70b9d9995f7b59fb590",
+          "metadataReportedBytes": 1450376,
+          "metadataReportedDurationSeconds": 36.25795,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        },
+        {
+          "title": "File:Chapter 110, An-Nasr (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 151774750,
+          "descriptionRevisionId": 1299686647,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_110,_An-Nasr_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1299686647",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Chapter_110%2C_An-Nasr_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-11-22T21:05:39Z",
+          "metadataReportedSha1": "34c9e17c7e37220b074c827f8c8ad608f91b5703",
+          "metadataReportedBytes": 739628,
+          "metadataReportedDurationSeconds": 41.74370490272938,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 111,
+      "expectedCanonicalAyat": 5,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 111, Al-Masad (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 111, Al-Masad (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 151658682,
+          "descriptionRevisionId": 1299686800,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_111,_Al-Masad_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1299686800",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Chapter_111%2C_Al-Masad_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-06T20:41:36Z",
+          "metadataReportedSha1": "71ba05d2068be1967e590e466cf58d468a3d900f",
+          "metadataReportedBytes": 1741902,
+          "metadataReportedDurationSeconds": 43.5461,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 112,
+      "expectedCanonicalAyat": 4,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 112, Al-Ikhlas (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 112, Al-Ikhlas (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115492630,
+          "descriptionRevisionId": 1318715876,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_112,_Al-Ikhlas_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318715876",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Chapter_112%2C_Al-Ikhlas_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-06T20:23:15Z",
+          "metadataReportedSha1": "6f23f815e9e0e87d0e0e95cefab9980ea86cdc51",
+          "metadataReportedBytes": 1017788,
+          "metadataReportedDurationSeconds": 25.44325,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 113,
+      "expectedCanonicalAyat": 5,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 113, Al-Falaq (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 113, Al-Falaq (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 141622910,
+          "descriptionRevisionId": 1300531561,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_113,_Al-Falaq_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1300531561",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Chapter_113%2C_Al-Falaq_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-06T20:32:01Z",
+          "metadataReportedSha1": "a670aa40ea6bce731a081c8c8d74b860989b32e8",
+          "metadataReportedBytes": 1549641,
+          "metadataReportedDurationSeconds": 38.739575,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        },
+        {
+          "title": "File:Chapter 113, Al-Falaq (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115476219,
+          "descriptionRevisionId": 1318721109,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_113,_Al-Falaq_(Murattal)_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318721109",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Chapter_113%2C_Al-Falaq_%28Murattal%29_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-12-14T20:17:28Z",
+          "metadataReportedSha1": "19ac87f2c105545c6dcfc7ffffe68cf4fc3698ae",
+          "metadataReportedBytes": 584764,
+          "metadataReportedDurationSeconds": 35.21308843137204,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    },
+    {
+      "surah": 114,
+      "expectedCanonicalAyat": 6,
+      "status": "candidate-awaiting-independent-qualified-review",
+      "reason": "Reciter reports completed series or recently published chapter; no independent qualified verification of every ayah or tajweed.",
+      "provisionalSelection": "File:Chapter 114, Al-Nas (Murattal) - Recitation of the Holy Qur'an.mp3",
+      "files": [
+        {
+          "title": "File:Chapter 114, Al-Nas (Murattal) - Recitation of the Holy Qur'an.mp3",
+          "pageId": 141623120,
+          "descriptionRevisionId": 1300531654,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_114,_Al-Nas_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1300531654",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Chapter_114%2C_Al-Nas_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2026-09-06T20:33:54Z",
+          "metadataReportedSha1": "602cc3b2ce7812d11ba345e3e67cbb999741274d",
+          "metadataReportedBytes": 1752351,
+          "metadataReportedDurationSeconds": 43.807325,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        },
+        {
+          "title": "File:Chapter 114, Al-Nas (Murattal) v2 - Recitation of the Holy Qur'an.mp3",
+          "pageId": 115492629,
+          "descriptionRevisionId": 1318720902,
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chapter_114,_Al-Nas_(Murattal)_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "descriptionRevisionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1318720902",
+          "originalAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Chapter_114%2C_Al-Nas_%28Murattal%29_v2_-_Recitation_of_the_Holy_Qur%27an.mp3",
+          "latestUploadTimestamp": "2025-12-14T20:18:50Z",
+          "metadataReportedSha1": "25fcddeebfbc3a76fce16d99741af2d49d7874ac",
+          "metadataReportedBytes": 819363,
+          "metadataReportedDurationSeconds": 50.07674550217732,
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "artistMetadata": "Atcovi",
+          "creditMetadata": "Own work",
+          "uploaderMetadata": "Atcovi",
+          "descriptionExplicitHafs": true,
+          "descriptionExplicitMurattal": true
+        }
+      ]
+    }
+  ],
+  "metadataCoverage": {
+    "surahTitles": 114,
+    "fileCandidates": 120,
+    "cc0FileCandidates": 120,
+    "explicitHafsFileDescriptions": 118,
+    "quarantinedSurahs": 23,
+    "candidateSurahs": 91,
+    "candidateExpectedAyat": 3845,
+    "allProvisionalSelectionReportedBytes": 6089699830,
+    "allProvisionalSelectionReportedDurationSeconds": 119550.51294
+  }
+}
